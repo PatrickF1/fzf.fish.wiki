@@ -1,0 +1,2 @@
+The design philosophy can be summed up as this (quoting @JorgeBucaran in https://github.com/jorgebucaran/fisher/issues/610):
+> Small is beautiful, make each program do one thing well, and use composition.
