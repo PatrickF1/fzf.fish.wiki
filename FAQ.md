@@ -6,7 +6,7 @@ bind \cv 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS $SHELL_VAR_OPTS" __fzf_search_shel
 ```
 Make sure the command that updates `FZF_DEFAULT_OPTS` and then calls the fzf function is in one string.
 
-### How can I change just one key binding?
+### How can I customize only one key binding?
 To change one key binding without having to set `fzf_fish_custom_keybindings` and thereby erasing all default bindings, erase the default key binding for the command and set a new one. For example, to change "search current directory" to Ctrl+t, put in your `config.fish`:
 ```fish
 bind --erase \cf
