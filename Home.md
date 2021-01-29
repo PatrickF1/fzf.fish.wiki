@@ -11,4 +11,4 @@ Much of the content of the Wiki originally lived in the readme. Initially, it ma
 - Making updates to the front page of the repo makes writing English more anxiety-ridden for me than releasing new features.
 - A Wiki naturally lends itself to organizing all the thoughts I want to write down.
 - A lot of what I wanted to explain to users is not documentation per se (e.g. FAQ and design philosophy).
-- Finally, I obsess over my words and find myself to writing and rewriting every sentence again and again.
+- Finally, I obsess over my words and find myself writing and rewriting every sentence again and again.
