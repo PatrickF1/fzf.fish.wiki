@@ -2,9 +2,11 @@ The design philosophy can be summed up as this ([quoting @JorgeBucaran](https://
 > Small is beautiful, make each program do one thing well, and use composition.
 
 ## Small is beautiful
-- less functionality generally means less bugs
-- less functionality will make this plugin faster to understand and master
-- less functionality means less maintenance burden for me, which is important because I am developing this plugin at the cost of my own free time
+Less functionality
+- means less bugs
+- will make this plugin faster to set up, understand, and master
+- means less maintenance burden for me
+- helps reduce feature cruft
 
 ## Make each program do one thing well
 What `fzf.fish` focuses on is helping users _complete_ their commands more efficiently and accurately. It does not aim to help users _execute_ their commands. This is why all its features have to do with inserting the user's selection into the command line and has no functionality for instant `cd` or open with `$EDITOR`.
