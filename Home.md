@@ -1,7 +1,8 @@
 # 🔍🐟 fzf.fish wiki ✏️📘
 Welcome to the Wiki, where you can read the Q&A style help or learn about the vision of this project!
 
-Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as  the readme is easily accessible and could be updated alongside the code. However, the process became burdensome as the plugin grew in features and complexity:
+## Why did I move documentation from the readme to the Wiki?
+Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as  the readme is easily accessible and could be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
 - There is a tension between providing comprehensive documentation and keeping the readme easy to scroll through.
 - No matter how succinct I tried to keep each section--even at the cost of important details--it was becoming difficult to quickly find what one is looking for.
 - A long readme that can't be finished in one sitting is intimidating for prospective users.
