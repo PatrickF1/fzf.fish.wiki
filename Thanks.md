@@ -1,6 +1,6 @@
 > None of us got to where we are alone
 
-I truly believe that, and I'd like to give credit to those who have been by my side. And so, in no particular order, I'd like to thank a few people who have supported me in meaningful ways on this project.
+I truly believe that, and I'd like to give credit to those who have been by my side in meaningful ways:
 
 ### [Ilan Cosman](github.com/IlanCosman)
 Ilan helped fix several bugs no one even noticed and greatly improved code quality. Outside of the code, he has also provided me first-class support on integrating [Clownfish](github.com/IlanCosman/clownfish) so that fzf.fish can have automated tests.
