@@ -12,3 +12,14 @@ To change one key binding without having to set `fzf_fish_custom_keybindings` an
 bind --erase \cf
 bind \ct __fzf_search_current_dir
 ```
+
+### How can I open fzf in a new Tmux-pane?
+Unlike [jethrokuan/fzf](https://github.com/jethrokuan/fzf), `fzf.fish` does not integrate with [fzf-tmux](https://github.com/junegunn/fzf#fzf-tmux-script). And this is because it requires minimal effort. Simply make the following function accessible, weather by defining it in your `config.fish` or in `~/.config/fish/functions/fzf.fish` (so that it will be autoloaded):
+```fish
+function fzf --wraps=fzf --description="Use fzf-tmux if in tmux session"
+  if set --query TMUX
+    fzf-tmux $argv
+  else
+    command fzf $argv
+end
+```
