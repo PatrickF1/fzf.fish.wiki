@@ -1,16 +1,14 @@
 # 🔍🐟 fzf.fish wiki ✏️📘
 Welcome to the Wiki, where you can read the Q&A style help or learn about the vision of this project!
 
-Please keep in mind that this Wiki exists _outside_ the `fzf.fish` git repo, hence the documentation should only be assumed to be written for the latest commit of the `main` branch.
+Bear in mind that while I update the Wiki in lockstep with the `main` branch, I do not keep around documentation pertaining only to previous versions. Therefore, consider updating `fzf.fish` before reading the Wiki.
 
 ## Why did I move documentation from the readme to the Wiki?
 Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as  the readme is easily accessible and could be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
-- There is a tension between providing comprehensive documentation and keeping the readme easy to scroll through.
-- No matter how succinct I tried to keep each section--even at the cost of important details--it was becoming difficult to quickly find what one is looking for.
-- A long readme that can't be finished in one sitting is intimidating for prospective users.
+- There is a tension between providing comprehensive documentation and keeping the readme easy to scroll through. It requires a lot of effort to balance that.
+- No matter how succinct I tried to be, the readme was becoming very long, such that it was intimidating for prospective users and hard to navigate for existing users.
 - Most people reading the git log for the latest changes likely find non-feature-related diffs and commits changes distracting.
-- Having to commit and push adds friction to the process.
-- Making updates to the front page of the repo makes writing English more anxiety-ridden for me than releasing new features.
-- A Wiki naturally lends itself to organizing all the thoughts I want to write down.
+- Making updates to the front page of the repo makes is more anxiety-ridden for me than releasing new features.
+- Having multiple pages and a sidebar at my disposal makes organizing my thoughts a lot easier.
 - A lot of what I wanted to explain to users is not documentation per se (e.g. FAQ and design philosophy).
 - Finally, I obsess over my words and find myself writing and rewriting every sentence again and again.
