@@ -1,6 +1,7 @@
 # 🔍🐟 fzf.fish wiki ✏️📘
 Welcome to the Wiki, where you can read the Q&A style help or learn about the vision of this project!
-Readers take note: since the Wiki exists outside of the `fzf.fish` git repo, the documentation can only be assumed to be accurate for the latest commit on the `main` branch. Therefore, if you are not running the latest release of `fzf.fish`, the Wiki may not be accurate for you.
+
+Please keep in mind that this Wiki exists _outside_ the `fzf.fish` git repo, hence the documentation should only be assumed to be written for the latest commit of the `main` branch.
 
 ## Why did I move documentation from the readme to the Wiki?
 Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as  the readme is easily accessible and could be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
