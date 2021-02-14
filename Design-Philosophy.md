@@ -10,7 +10,8 @@ Less functionality
 - helps reduce feature cruft
 
 ## Make each program do one thing well
-What `fzf.fish` focuses on is helping users _complete_ the most common patterns of commands more efficiently and accurately. It does not aim to help users _execute_ their commands. It does not aim to cover 100% of fzf use cases, or even 70%. This is why all its features have to do with inserting the user's selection into the command line and has no functionality for instant `cd` or open with `$EDITOR`.
+What `fzf.fish` focuses on is helping users _complete_ the most common patterns of commands more efficiently and accurately. It does not aim to help users _execute_ their commands. It does not aim to cover 100% of fzf use cases, or even 95%. Following the [Parento Principle](https://en.wikipedia.org/wiki/Pareto_principle), my goal is to cover roughly 80% of use cases with 20% of the required features.
+This is why all its features have to do with inserting the user's selection into the command line and has no functionality for instant `cd` or open with `$EDITOR`.
 
 ## Use composition
 One advantage of focusing on helping users insert entities into their command line each feature can be easily composed into a command to do perform a wide swath of actions. For example, the find file feature can be combined with `cd`, `vim`, `emacs`, `code`, `rmdir`, `ln`--you name it. A command that only `cd`s into a directory cannot have such flexibility.
