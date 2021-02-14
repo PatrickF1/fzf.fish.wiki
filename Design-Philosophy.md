@@ -10,7 +10,7 @@ Less functionality
 - helps reduce feature cruft
 
 ## Make each program do one thing well
-What `fzf.fish` focuses on is helping users _complete_ the most common patterns of commands more efficiently and accurately. It does not aim to help users _execute_ their commands. It does not aim to cover 100% of fzf use cases, or even 95%. Following the [Parento Principle](https://en.wikipedia.org/wiki/Pareto_principle), my goal is to cover roughly 80% of use cases with 20% of the required features.
+What `fzf.fish` focuses on is helping users _complete_ the most common patterns of commands more efficiently and accurately. It does not aim to help users _execute_ their commands. It does not aim to cover 100% of fzf use cases, or even 95%. Following the [Pareto Principle](https://en.wikipedia.org/wiki/Pareto_principle), my goal is to cover roughly 80% of use cases with 20% of the required features.
 This is why all its features have to do with inserting the user's selection into the command line and has no functionality for instant `cd` or open with `$EDITOR`.
 
 ## Use composition
