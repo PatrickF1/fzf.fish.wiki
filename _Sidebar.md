@@ -8,3 +8,5 @@
 **Help**
 - [[Troubleshooting]]
 - [[FAQ]]
+
+[[Contributing]]
