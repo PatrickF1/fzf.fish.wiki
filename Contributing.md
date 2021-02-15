@@ -15,19 +15,16 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
 
 ### Naming Conventions
 
-Local variables should be named in `camelCase`.
+All variables and functions should be named in `snake_case`.
+For variables and functions exposed to the user but not meant for the user to interact with, prepend an underscore in front of the name.
 
-- `set -l numberOfNewlines`
-
-Anything exposed to the shell or user--functions, global/universal variables, and files--should be named in `snake_case`. 
-For anything that the user is not meant to interact with directly, prepend an underscore in front.
 
 ## Testing
 
 ### Dependencies
 
-- [Fishtape][] - Runs fish tests
-- [Clownfish][] - Mocks the behavior of commands
+- [jorgebucaran/fishtape](https://github.com/IlanCosman/clownfish) - Runs fish tests
+- [IlanCosman/clownfish](https://github.com/jorgebucaran/fishtape) - Mocks the behavior of commands
 
 Run tests like so from the repository root
 
@@ -38,6 +35,3 @@ fishtape tests/*/*
 ## Feature development
 
 When developing new features or changing existing features, make sure to update the readme and add tests.
-
-[clownfish]: https://github.com/IlanCosman/clownfish
-[fishtape]: https://github.com/jorgebucaran/fishtape
