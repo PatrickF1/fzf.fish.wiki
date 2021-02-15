@@ -18,18 +18,17 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
 All variables and functions should be named in `snake_case`.
 For variables and functions exposed to the user but not meant for the user to interact with, prepend an underscore in front of the name.
 
-
 ## Testing
 
 ### Dependencies
 
-- [jorgebucaran/fishtape](https://github.com/IlanCosman/clownfish) - Runs fish tests
+- [jorgebucaran/fishtape](https://github.com/IlanCosman/clownfish) - Runs Fish tests
 - [IlanCosman/clownfish](https://github.com/jorgebucaran/fishtape) - Mocks the behavior of commands
 
 Run tests like so from the repository root
 
 ```console
-fishtape tests/*/* 
+fishtape tests/*/*
 ```
 
 ## Feature development
