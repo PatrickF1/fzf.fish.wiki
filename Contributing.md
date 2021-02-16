@@ -11,6 +11,10 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
   - Note that MacOS utils often do not support long flags, in which case one should use the short option
 - Piping > command substitution
 
+## Format
+Fish code formatting is done via `fish_indent`, which is available as a VSCode plugin.
+Markdown and YAML formatting is done via Prettier, run with just the defaults.
+
 ## Naming Conventions
 
 All variables and functions should be named in `snake_case`.
