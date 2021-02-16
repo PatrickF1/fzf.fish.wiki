@@ -1,10 +1,8 @@
-# Contributing
-
 Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosman/tide/blob/main/CONTRIBUTING.md).
 
-## Code Conventions
+# Code Conventions
 
-### Style Guide
+## Style Guide
 
 - `if` > `and` or `or`
 - `test` > `[...]`
@@ -13,14 +11,14 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
   - Note that MacOS utils often do not support long flags, in which case one should use the short option
 - Piping > command substitution
 
-### Naming Conventions
+## Naming Conventions
 
 All variables and functions should be named in `snake_case`.
 For variables and functions exposed to the user but not meant for the user to interact with, prepend an underscore in front of the name.
 
-## Testing
+# Testing
 
-### Dependencies
+## Dependencies
 
 - [jorgebucaran/fishtape](https://github.com/IlanCosman/clownfish) - Runs Fish tests
 - [IlanCosman/clownfish](https://github.com/jorgebucaran/fishtape) - Mocks the behavior of commands
@@ -31,6 +29,6 @@ Run tests like so from the repository root
 fishtape tests/*/*
 ```
 
-## Feature development
+# Feature development
 
 When developing new features or changing existing features, make sure to update the readme and add tests.
