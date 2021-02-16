@@ -15,3 +15,10 @@ This is why all its features have to do with inserting the user's selection into
 
 ## Use composition
 One advantage of focusing on helping users insert entities into their command line each feature can be easily composed into a command to do perform a wide swath of actions. For example, the find file feature can be combined with `cd`, `vim`, `emacs`, `code`, `rmdir`, `ln`--you name it. A command that only `cd`s into a directory cannot have such flexibility.
+
+# Criteria for new features
+It is better to not have a feature than to have a feature that users do not use, cannot trust, dislike using, or find confusing. Put positively, new features should
+- be helpful for a wide swath of users
+- work reliably, barring bugs
+- be performant and have a low-friction UX
+- intuitive to use
