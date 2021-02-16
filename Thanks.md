@@ -13,3 +13,6 @@ Without Jorge, I would probably have stopped maintaining fzf.fish. He rooted for
 
 ### [Jethro Kuan](github.com/jethrokuan)
 Jethro gave me his blessings for this project to one day over take his own fzf fish plugin ([jethrokuan/fzf](github.com/jethrokuan/fzf)). Thank you for being egoless and rooting for me.
+
+### [Quentin Dawans](github.com/ovv)
+Quenten is a master of fish and fzf. He taught me to use fzf field index expressions and segment my super long fish lines with `\` to make them more readable. He has also contributed important bug fixes and major features that I had never thought of but are surely useful.
