@@ -19,6 +19,7 @@ One advantage of focusing on helping users insert entities into their command li
 # Criteria for new features
 It is better to not have a feature than to have a feature that users do not use, cannot trust, dislike using, or find confusing. Put positively, new features should
 - be helpful for a wide swath of users
-- work reliably, barring bugs
+- work consistently for all users, no matter how they use it or how they configure their environment
 - be performant and have a low-friction UX
 - intuitive to use
+- be innovative - offer a unique solution not offered by another, readily available tool
