@@ -23,3 +23,9 @@ function fzf --wraps=fzf --description="Use fzf-tmux if in tmux session"
     command fzf $argv
 end
 ```
+
+### How can I exclude the timestamp from being the search scope when using the command history feature?
+While being able to search the command timestamp has been useful for me when I want to find the commands I executed from a particular day, you may want to exclude it to make use of fzf's [prefix matcher ^](https://github.com/junegunn/fzf/blob/master/README.md#search-syntax). To do this, we can take advantage of `--nth` option to show the timestamps but exclude them from the search scope:
+```fish
+bind \cr 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS '--nth=4..'" __fzf_search_history'
+```
