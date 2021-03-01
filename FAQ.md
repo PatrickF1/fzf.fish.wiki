@@ -29,3 +29,4 @@ While being able to search the command timestamp has been useful for me when I w
 ```fish
 bind \cr 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS '--nth=4..'" __fzf_search_history'
 ```
+See [#128](https://github.com/PatrickF1/fzf.fish/issues/128).
