@@ -30,7 +30,7 @@ For variables and functions exposed to the user but not meant for the user to in
 Run tests like so from the repository root
 
 ```console
-fishtape tests/*/*
+fishtape tests/*/*.fish
 ```
 
 # Feature development
