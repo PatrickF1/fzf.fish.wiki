@@ -1,10 +1,5 @@
 ### How can I pass Fzf options specific to one command?
-Want to change how Fzf works for one command without changing Fzf for all commands? You can change `FZF_DEFAULT_OPTS` right before executing the specific function and without clobbering its value in your shell environment by incorporating it into your key binding. For example
-```fish
-bind \cr 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS $HISTORY_OPTS" __fzf_search_history'
-bind \cv 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS $SHELL_VAR_OPTS" $__fzf_search_vars_cmd'
-```
-Make sure the command that updates `FZF_DEFAULT_OPTS` and then calls the fzf function is in one string.
+This is now a first-class feature. See https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command
 
 ### How can I customize only one key binding?
 To change one key binding without having to set `fzf_fish_custom_keybindings` and thereby erasing all default bindings, erase the default key binding for the command and set a new one. For example, to change "search current directory" to Ctrl+t, put in your `config.fish`:
