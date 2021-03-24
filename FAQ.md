@@ -25,3 +25,11 @@ While being able to search the command timestamp has been useful for me when I w
 bind \cr 'FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS '--nth=4..'" __fzf_search_history'
 ```
 See [#128](https://github.com/PatrickF1/fzf.fish/issues/128).
+
+# How can I use a specific release of fzf.fish?
+Does the latest version contain bugs or changes that don't jibe with your workflow? Please open a new discussion and I'll get on it. And in the meantime, feel free to use an older version. For example:
+```console
+fisher remove patrickf1/fzf.fish        # first uninstall the current version or fisher will complain about conflicting files
+fisher install patrickf1/fzf.fish@v5.7  # lock in the plugin at 5.7, subsequent calls to fisher update will not cause this to update
+```
+I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
