@@ -1,8 +1,10 @@
 ### How can I use a specific release of fzf.fish?
 Does the latest version contain bugs or changes that don't jibe with your workflow? Please open a new discussion and I'll get on it. And in the meantime, feel free to use an older version. For example:
 ```console
-fisher remove patrickf1/fzf.fish        # first uninstall the current version or fisher will complain about conflicting files
-fisher install patrickf1/fzf.fish@v5.7  # lock in the plugin at 5.7, subsequent calls to fisher update will not cause this to update
+# first uninstall the current version or fisher will complain about conflicting files
+fisher remove patrickf1/fzf.fish
+# lock in the plugin at 5.7, subsequent calls to fisher update will not cause this to update
+fisher install patrickf1/fzf.fish@v5.7
 ```
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
 
