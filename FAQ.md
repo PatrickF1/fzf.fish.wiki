@@ -3,7 +3,7 @@ Does the latest version contain bugs or changes that don't jibe with your workfl
 ```console
 # first uninstall the current version or fisher will complain about conflicting files
 fisher remove patrickf1/fzf.fish
-# lock in the plugin at 5.7, subsequent calls to fisher update will not cause this to update
+# freeze the plugin version at v5.7; subsequent calls to `fisher update` will not cause it to update
 fisher install patrickf1/fzf.fish@v5.7
 ```
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
