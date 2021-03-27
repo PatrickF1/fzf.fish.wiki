@@ -14,5 +14,5 @@
 ### Unable to set custom FZF_DEFAULT_OPTS
 Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/106). If you're getting this error `set: Universal variable 'FZF_DEFAULT_OPTS' is shadowed by the global variable of the same name.`, try these steps:
 - close your current fish session, open a new shell, and checking if `FZF_DEFAULT_OPTS` is now the right value
-- use `set --show FZF_DEFAULT_OPTS` to infer what is overriding your custom variable
+- use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
