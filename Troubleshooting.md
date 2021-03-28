@@ -5,7 +5,7 @@
 - Ensure you're using the minimum required version of fish.
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
 
-### File search feature does not work
+### Search directory feature does not work
 
 - If you are on certain distribution of Linux, you will need to alias `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
 - `fd`, by default, ignores files also ignored by git. Check your local and global `.gitignore` files to see if the files not showing up have been ignored.
@@ -16,3 +16,6 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - close your current fish session, open a new shell, and checking if `FZF_DEFAULT_OPTS` is now the right value
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
+
+### Search history command preview is missing colors
+See https://github.com/fish-shell/fish-shell/issues/7855.
