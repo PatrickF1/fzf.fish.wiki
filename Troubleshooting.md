@@ -19,3 +19,6 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 
 ### Search history command preview is missing colors
 See https://github.com/fish-shell/fish-shell/issues/7855.
+
+### unknown option: --marker=*
+See https://github.com/PatrickF1/fzf.fish/discussions/149
