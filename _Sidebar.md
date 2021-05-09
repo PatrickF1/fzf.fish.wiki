@@ -7,6 +7,6 @@
 
 **Help**
 - [[Troubleshooting]]
-- [[FAQ]]
+- [[Cookbook]]
 
 [[Contributing]]
