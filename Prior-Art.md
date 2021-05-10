@@ -2,7 +2,7 @@ If `fzf.fish` is a useful plugin, it is by standing on the shoulder of giants. T
 
 ### Jethrokuan/fzf
 
-[jethrokuan/fzf][] is another fzf plugin that provides similar features and is prevalent in the fish community (600+ stargazers and 30 contributors, including me). In fact, I referenced it when creating this plugin—thank you Jethro!
+[jethrokuan/fzf][] is another fzf plugin that provides similar features and is prevalent in the fish community (600+ stargazers and 30 contributors, including me). In fact, I referenced it frequently while developing this plugin—thank you Jethro!
 
 So why _another_ fzf plugin? While contributing to `jethrokuan/fzf`, I was discouraged by the complexity and inefficiency of the code that resulted from feature cruft (e.g. it's feature set is redundant, providing overlapping ways to action on files: find, cd, and open) and poor design decisions (e.g. Tmux support was implemented using a variable command). Moreover, the plugin hadn't received a major update in over a year (Jethro later confirmed to me that he stopped using fish). Wanting a sharper, actively improving tool and to give back to the community, I decided to write my own plugin.
 
