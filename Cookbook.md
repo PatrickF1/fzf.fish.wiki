@@ -8,9 +8,6 @@ fisher install patrickf1/fzf.fish@v5.7
 ```
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
 
-### How can I pass Fzf options specific to one command?
-This is now a first-class feature. See https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command
-
 ### How can I customize only one key binding?
 To change one key binding without having to set `fzf_fish_custom_keybindings` and thereby erasing all default bindings, erase the default key binding for the command and set a new one. For example, to change "search current directory" to Ctrl+t, put in your `config.fish`:
 ```fish
