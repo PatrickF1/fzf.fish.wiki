@@ -35,4 +35,5 @@ fishtape tests/*/*.fish
 
 # Feature development
 
+Before opening up a PR to add a new feature, please run the idea by me and the community through a [Discussion](https://github.com/PatrickF1/fzf.fish/discussions/categories/ideas). That way, we can make sure the feature has the right characteristics to be included in the plugin.
 When developing new features or changing existing features, make sure to update the readme and add tests.
