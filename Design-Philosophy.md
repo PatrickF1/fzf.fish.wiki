@@ -5,6 +5,8 @@ The design philosophy can be summed up as this ([quoting @JorgeBucaran](https://
 Less functionality
 - means less bugs
 - correlates with simpler code
+- correlates with faster code
+- means less documentation that users have to read
 - will make this plugin faster to set up, understand, and master
 - means less maintenance burden for me
 - helps reduce feature cruft
