@@ -35,11 +35,4 @@ set --export fzf_history_opts "--nth=4.."
 See [#128](https://github.com/PatrickF1/fzf.fish/issues/128).
 
 ### How can I customize file previews based on the file type?
-While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. For example:
-```fish
-function fzf_preview_files
-  # switch based on file type and handle each file type differently
-end
-
-set fzf_preview_file_cmd fzf_preview_files
-```
+While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. Here is a [well-thought-out example](https://github.com/kidonng/dotfiles/blob/master/.config/fish/functions/__fzf_preview_file_content.fish) submitted by @kidonng.
