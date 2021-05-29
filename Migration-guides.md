@@ -1,6 +1,6 @@
-# v7.0
+# v7
 
-# v5.0
+# v5
 If you do not use custom key bindings, there is nothing you need to do to upgrade to v5. However, if you do, you need to update your key binding to call `__fzf_search_current_dir` with two new arguments:
 ```fish
 # If you use custom key bindings, change this...
@@ -14,4 +14,4 @@ bind --mode insert \cv $search_vars_cmd
 ```
 See [conf.d/fzf.fish](https://github.com/PatrickF1/fzf.fish/blob/53c522aef128686e2960c9057d6336b7032f89a4/conf.d/fzf.fish#L6) for more details.
 
-# v2.0
+# v2
