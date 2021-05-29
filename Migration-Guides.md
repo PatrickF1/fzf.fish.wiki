@@ -15,4 +15,4 @@ bind --mode insert \cv $search_vars_cmd
 See [conf.d/fzf.fish](https://github.com/PatrickF1/fzf.fish/blob/53c522aef128686e2960c9057d6336b7032f89a4/conf.d/fzf.fish#L6) for more details.
 
 # v2
-After much feedback around Search Git Log's Ctrl+l key binding conflicting with clear screen, I have decided to change its key binding to `Ctrl+Alt+l`. An alternative option I considered was just `Alt+l`, which is shorter but I realized conflicts with `__fish_list_current_token`, which is actually quite useful.
+After much feedback around Search Git Log's `Ctrl+L` key binding conflicting with clear screen, I have decided to change its key binding to `Ctrl+Alt+L`. An alternative option I considered was just `Alt+L`, which is shorter but I realized conflicts with `__fish_list_current_token`, which is actually quite useful.
