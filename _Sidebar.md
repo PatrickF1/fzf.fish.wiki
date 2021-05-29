@@ -8,5 +8,6 @@
 **Help**
 - [[Troubleshooting]]
 - [[Cookbook]]
+- [[Migration Guides]]
 
 [[Contributing]]
