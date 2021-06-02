@@ -4,7 +4,7 @@
 - Ensure [jethrokuan/fzf](https://github.com/jethrokuan/fzf) and the [Fish extension](https://github.com/junegunn/fzf/blob/master/shell/key-bindings.fish) that ships with fzf are uninstalled.
 - Ensure you're using the minimum required version of fish.
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
-- Switch to a new terminal session (https://github.com/PatrickF1/fzf.fish/discussions/168).
+- Switch to a new terminal session ([#168](https://github.com/PatrickF1/fzf.fish/discussions/168)).
 
 ### Search directory feature does not work
 
