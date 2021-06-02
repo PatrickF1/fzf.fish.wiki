@@ -32,7 +32,7 @@ While being able to search the command timestamp can be useful to find the comma
 ```fish
 set --export fzf_history_opts "--nth=4.."
 ```
-See [#128](https://github.com/PatrickF1/fzf.fish/issues/128).
+See [#169](https://github.com/PatrickF1/fzf.fish/discussions/169).
 
 ### How can I customize file previews based on the file type?
 While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. Here is a [well-thought-out example](https://github.com/kidonng/dotfiles/blob/master/.config/fish/functions/__fzf_preview_file_content.fish) submitted by @kidonng.
