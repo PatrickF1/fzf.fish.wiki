@@ -1,5 +1,5 @@
 ### How can I use a specific release of fzf.fish?
-Does the latest version contain bugs or changes that don't jibe with your workflow? Please open a new discussion and I'll get on it. And in the meantime, feel free to use an older version. For example:
+Does the latest version contain bugs or changes that don't jibe with your workflow? Please open a new discussion and we can chat about it. And in the meantime, feel free to use an older version. For example:
 ```console
 # first, uninstall the current version or fisher will complain about conflicting files
 fisher remove patrickf1/fzf.fish
