@@ -2,7 +2,7 @@ Don't like the new changes? Don't have enough time to migrate? Freeze your plugi
 
 # v7
 ## Search directory's key binding changed
-The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. This is to avoid conflict with the oft-used `forward-char`.
+The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. This new binding avoids conflict with the oft-used `forward-char`.
 
 ## Custom key binding mechanism completely replaced
 The former method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been abolished. Hallelujah! Enter a new, much easier and flexible wrapper for configuring your bindings: `fzf_configure_bindings`. Run `fzf_configure_bindings --help` for docs.
