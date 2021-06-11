@@ -1,7 +1,7 @@
 Don't like the new changes? Don't have enough time to migrate? Freeze your plugin at its current version and update when you're ready. See the [Cookbook](https://github.com/PatrickF1/fzf.fish/wiki/Cookbook#how-can-i-use-a-specific-release-of-fzffish).
 
 # v7
-## Search directory key binding changed
+## Search directory's key binding changed
 The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. This is to avoid conflict with the oft-used `forward-char`.
 
 ## New wrapper for configuring your key bindings
