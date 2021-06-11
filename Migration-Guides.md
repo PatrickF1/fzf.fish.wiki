@@ -2,17 +2,15 @@ Don't like the new changes? Don't have enough time to migrate? Freeze your plugi
 
 # v7
 ## Search directory's key binding changed
-The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. This new binding avoids conflict with the oft-used `forward-char`. To revert to the original binding, add this to your `config.fish`:
+The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. To revert to the original binding, add this to your `config.fish`:
 ```fish
 fzf_configure_bindings --directory=\cf
 ```
 
 ## Custom key binding mechanism completely replaced
-The former method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been abolished. Hallelujah! Enter a new, much easier and flexible wrapper for configuring your bindings: `fzf_configure_bindings`. It has no learning curve and is thoroughly documented.
-
-Users who customize their bindings **must** migrate to this method because I also took opportunity of this _major_ release to change several of the function names now that they are properly abstracted. It should only take one line--one invocation of `fzf_configure_bindings`--to port over all your custom bindings. Hopefully, the migration process is painless and worth it.
-
-Users who did not customize their bindings (probably because doing so was tedious and hacky) are encouraged to use this to customize their bindings to their hearts' content now that this is a much smoother process.
+The former method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been replaced with `fzf_configure_bindings`.
+- Users who customize their bindings **must** migrate to this method because all the private function names have been renamed. Thankfully, it should only take one line--one invocation of `fzf_configure_bindings`--to port over all your custom bindings.
+- Users who did not customize their bindings (probably because doing so was tedious and hacky) are encouraged to use this to customize their bindings to their hearts' content now that this is a much smoother process.
 
 Here's how I would migrate:.
 1. Read `fzf_configure_bindings --help`
