@@ -4,10 +4,12 @@ Don't like the new changes? Don't have enough time to migrate? Freeze your plugi
 ## Search directory's key binding changed
 The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. This is to avoid conflict with the oft-used `forward-char`.
 
-## New wrapper for configuring your key bindings
-The old method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been abolished. Enter a new, much easier and flexible wrapper for configuring your bindings: `fzf_install_bindings`. Run `fzf_install_bindings --help` for docs.
+## Custom key binding mechanism completely replaced
+The former method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been abolished. Hallelujah! Enter a new, much easier and flexible wrapper for configuring your bindings: `fzf_configure_bindings`. Run `fzf_configure_bindings --help` for docs.
 
-Users who customize their bindings **must** migrate to this method, because I also took opportunity of this release to change function names now that they are properly abstracted. However, even users who did not customize their bindings (probably because doing so was tedious and ugly) are encouraged to use this to customize their bindings to their hearts' content now that this is a first-class, documented and adaptable feature.
+Users who customize their bindings **must** migrate to this method because I also took opportunity of this _major_ release to change several of the search function names now that they are properly abstracted. It should only take one line--one invocation to `fzf_configure_bindings`--to port over your custom bindings. Hopefully, the migration process is worth it.
+
+Users who did not customize their bindings (probably because doing so was tedious and hacky) are encouraged to use this to customize their bindings to their hearts' content now that this is a first-class, documented and adaptable feature.
 
 # v5
 If you do not use custom key bindings, there is nothing you need to do to upgrade to v5. However, if you do, you need to update your key binding to call `__fzf_search_current_dir` with two new arguments:
