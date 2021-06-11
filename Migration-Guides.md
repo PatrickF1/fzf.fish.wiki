@@ -9,14 +9,12 @@ fzf_configure_bindings --directory=\cf
 ```
 
 ## Custom key binding mechanism completely replaced
-The former method of customizing your key bindings by setting `fzf_fish_custom_keybindings` and then installing all the bindings yourself has been replaced with `fzf_configure_bindings`.
-- Users who customize their bindings **must** migrate to this method `fzf_fish_custom_keybindings ` no longer prevents the default bindings, and also because all the private function names have been renamed. Thankfully, it should only take one invocation of `fzf_configure_bindings` to port over all your custom bindings.
-- Users who did not customize their bindings (probably because doing so was tedious and hacky) are encouraged to use this to customize their bindings to their hearts' content now that this is a much smoother process.
-
-Here's how I would migrate:.
+The former method DIY bindings with `fzf_fish_custom_keybindings` has been replaced with `fzf_configure_bindings`. Users who customize their bindings **must** migrate to this function because `fzf_fish_custom_keybindings` no longer prevents the default bindings, and also because all the private function names have been renamed. Thankfully, it should only take one invocation of `fzf_configure_bindings` to port over all your custom bindings:
 1. Read `fzf_configure_bindings --help`
 2. Play around with it on your command line until you've achieve your desired set of key bindings. There are no side effects of repeatedly executing it in the same session.
 3. Add your `fzf_configure_bindings` command to your `config.fish`: it is safe to do so and it is expected to live there if you want your changes to persist.
+
+Users who did not customize their bindings (probably because doing so was tedious and hacky) are encouraged to use this to customize their bindings to their hearts' content now that this is a much smoother process.
 
 # v5
 If you do not use custom key bindings, there is nothing you need to do to upgrade to v5. However, if you do, you need to update your key binding to call `__fzf_search_current_dir` with two new arguments:
