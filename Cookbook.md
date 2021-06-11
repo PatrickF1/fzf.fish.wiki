@@ -9,11 +9,7 @@ fisher install patrickf1/fzf.fish@v6.5
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
 
 ### How can I customize only one key binding?
-To change one key binding without having to set `fzf_fish_custom_keybindings` and thereby erasing all default bindings, erase the default key binding for the command and set a new one. For example, to change "search current directory" to Ctrl+t, put in your `config.fish`:
-```fish
-bind --erase \cf
-bind \ct __fzf_search_current_dir
-```
+This is now a first-class feature. See https://github.com/PatrickF1/fzf.fish#customize-key-bindings.
 
 ### How can I open fzf in a new Tmux-pane?
 Unlike [jethrokuan/fzf](https://github.com/jethrokuan/fzf), `fzf.fish` does not integrate with [fzf-tmux](https://github.com/junegunn/fzf#fzf-tmux-script). And this is because it requires minimal effort. Simply make the following function accessible, whether by defining it in your `config.fish` or in `~/.config/fish/functions/fzf.fish` (so that it will be autoloaded):
