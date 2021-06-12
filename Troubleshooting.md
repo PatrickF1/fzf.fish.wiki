@@ -1,6 +1,6 @@
 ### Key bindings do not work
 
-- Execute `bind` and check if there are bindings overriding the bindings starting with `__fzf_`.
+- Execute `bind` and check if there are bindings overriding the bindings starting with `_fzf_search_`.
 - Ensure [jethrokuan/fzf](https://github.com/jethrokuan/fzf) and the [Fish extension](https://github.com/junegunn/fzf/blob/master/shell/key-bindings.fish) that ships with fzf are uninstalled.
 - Ensure you're using the minimum required version of fish.
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
