@@ -8,6 +8,14 @@ fisher install patrickf1/fzf.fish@v6.5
 ```
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
 
+### How can I quickly view my key bindings?
+- If you're using the default bindings, you can quickly find them by running `fzf_configure_bindings -h`
+- If you're using custom bindings, you can cat your `config.fish` to see what key sequences you passed to `fzf_configure_bindings`
+- Alternatively, you can just run `bind --user` and inspect them
+
+If you're using custom bindings, you can cat your config.fish and see the options you passed to fzf_configure_bindings to see what they are
+
+Alternatively, just run bind --user to view your bindings
 ### How can I customize only one key binding?
 This is now a first-class feature. See https://github.com/PatrickF1/fzf.fish#customize-key-bindings.
 
