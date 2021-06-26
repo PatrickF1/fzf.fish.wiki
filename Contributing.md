@@ -30,8 +30,10 @@ For variables and functions exposed to the user but not meant for the user to in
 Run tests like so from the repository root
 
 ```console
-fishtape tests/*/*.fish
+CI=true fishtape tests/**.fish
 ```
+
+`CI=true` prevents `config.fish` from being skipped.
 
 # Feature development
 
