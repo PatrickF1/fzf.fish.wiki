@@ -39,7 +39,7 @@ set --export fzf_history_opts "--nth=4.."
 See [#169](https://github.com/PatrickF1/fzf.fish/discussions/169).
 
 ### How can I customize file previews based on the file type?
-While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. Here is a [well-thought-out example](https://github.com/kidonng/dotfiles/blob/master/.config/fish/functions/__fzf_preview_file_content.fish) submitted by @kidonng.
+While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. Here is a [well-thought-out example](https://github.com/kidonng/dotfiles/blob/4356fb2be6db24e9433826a86f2aa1d5c5b671ed/.config/fish/functions/__fzf_preview_file_content.fish) submitted by @kidonng.
 
 ### How can I change the colors used in the search directory feature?
 The colors shown in the search directory feature are introduced by fd and then piped to fzf. Fd's colors can be configured by setting the `LS_COLORS` variable. See https://github.com/sharkdp/fd#colorized-output and [#170](https://github.com/PatrickF1/fzf.fish/discussions/170).
