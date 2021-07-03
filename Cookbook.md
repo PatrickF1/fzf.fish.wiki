@@ -43,3 +43,6 @@ While the `fzf_preview_file_cmd` only allows you to specify one command to execu
 
 ### How can I change the colors used in the search directory feature?
 The colors shown in the search directory feature are introduced by fd and then piped to fzf. Fd's colors can be configured by setting the `LS_COLORS` variable. See https://github.com/sharkdp/fd#colorized-output and [#170](https://github.com/PatrickF1/fzf.fish/discussions/170).
+
+### How can I disable the fzf preview pane for a particular command?
+Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command) to pass `--preview=""` to the command. `--preview` will override the preview and result in no command being executed to generate the preview.
