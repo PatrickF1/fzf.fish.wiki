@@ -8,7 +8,8 @@
 
 ### Search directory feature does not work
 
-- If you are on certain distribution of Linux, you will need to alias `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
+- If you are on certain distribution of Linux, you will need to symlink `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
+- Similarly, on certain distributions of Linux, you will need to symlink `batcat` to `bat`.
 - `fd`, by default, ignores files also ignored by git. Check your local and global `.gitignore` files to see if the files not showing up have been ignored.
 - Ensure [fdclone](https://hp.vector.co.jp/authors/VA012337/soft/fd/index.html) is not installed.
 
