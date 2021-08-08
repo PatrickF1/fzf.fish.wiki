@@ -38,7 +38,7 @@ set --export fzf_history_opts "--nth=4.."
 ```
 
 ## How can I hide the command timestamp from search history?
-From [#193](https://github.com/PatrickF1/fzf.fish/discussions/193). 
+From [#193](https://github.com/PatrickF1/fzf.fish/discussions/193). You can use the `--with-nth` flag to transform the input passed into fzf and exclude the timestamp. Pass it into the search history flag using its custom fzf options flag:
 ```
 set fzf_history_opts --with-nth=4..
 ```
