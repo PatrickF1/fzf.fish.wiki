@@ -5,6 +5,7 @@
 - Ensure you're using the minimum required version of fish.
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
 - Switch to a new terminal session ([#168](https://github.com/PatrickF1/fzf.fish/discussions/168)).
+- Check your terminal's key bindings to see if it's intercepting the key binding ([#210](https://github.com/PatrickF1/fzf.fish/issues/210) is an example)
 
 ### Search directory feature does not work
 
