@@ -9,7 +9,7 @@ fzf_configure_bindings --directory=\cf
 ```
 
 ## Custom key binding mechanism completely replaced
-The former method DIY bindings with `fzf_fish_custom_keybindings` has been replaced with `fzf_configure_bindings`. Users who customize their bindings **must** migrate to this function because `fzf_fish_custom_keybindings` no longer prevents the default bindings, and also because all the private function names have been renamed. Thankfully, it should only take one invocation of `fzf_configure_bindings` to port over all your custom bindings:
+The former method DIY bindings with `fzf_fish_custom_keybindings` has been replaced with `fzf_configure_bindings`. Users who customize their bindings **must** migrate to this function because `fzf_fish_custom_keybindings` no longer exists and all the private function names have been renamed. Thankfully, it should only take one invocation of `fzf_configure_bindings` to port over all your custom bindings:
 1. Make sure you are on fish 3.2.0 or higher. fzf.fish's minimum version requirements were raised in v6.2.
 2. Read `fzf_configure_bindings --help`
 3. Play around with it on your command line until you've achieve your desired set of key bindings. There are no side effects of repeatedly executing it in the same session.
