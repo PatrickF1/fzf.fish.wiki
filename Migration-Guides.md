@@ -1,7 +1,7 @@
 # What if I'm not ready to migrate?
 Don't like the new changes? Don't have enough time to migrate? Freeze your plugin at its current version and update when you're ready. See the [Cookbook](https://github.com/PatrickF1/fzf.fish/wiki/Cookbook#how-can-i-use-a-specific-release-of-fzffish).
 
-# [v7 - released 2021-06-11](https://github.com/PatrickF1/fzf.fish/releases/tag/v7.0)
+# [v7](https://github.com/PatrickF1/fzf.fish/releases/tag/v7.0)
 ## Search directory's key binding changed
 The default key binding for search directory has been changed from <kbd>Ctrl</kbd>+<kbd>F</kbd> to <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>. To revert to the original binding, add this to your `config.fish`:
 ```fish
