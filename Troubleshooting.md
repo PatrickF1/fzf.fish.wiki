@@ -26,7 +26,7 @@ See https://github.com/fish-shell/fish-shell/issues/7855.
 ### Unknown command: fzf_fish_custom_keybindings
 You may have missed the v7 migration announcement. Follow the [directions here](https://github.com/PatrickF1/fzf.fish/wiki/Migration-Guides#v7) to migrate.
 
-### unknown option: --marker=*
+### Unknown option: --marker=*
 See https://github.com/PatrickF1/fzf.fish/discussions/149.
 
 ### Other text is being printed on top in fzf previews
