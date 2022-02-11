@@ -8,6 +8,9 @@ fisher install patrickf1/fzf.fish@v6.5
 ```
 I recommend taking a look at ensuing releases to make sure the release you picked doesn't contain not-yet-fixed impactful bugs.
 
+### How can I check which version of fzf.fish I'm on?
+Unfortunately, I have not built in an easy way to check the version of the plugin that you are running (there's not a simple, easy and clean way of doing it and fisher doesn't provide support for it either). The best way is to look at the git history of the repo and check which of the changes have been loaded into your fish shell by running `functions` on the function files. For example, the HEAD of v8.1 is [this commit](https://github.com/PatrickF1/fzf.fish/commit/22dd68487b2e53ee6f2bddef69cfd9c0c643bb95) and it contains a patch to `_fzf_search_processes`. You can run `functions _fzf_search_processes` to check if it contains that patch.
+
 ### How can I quickly view my key bindings?
 - If you're using the default bindings, you can quickly find them by running `fzf_configure_bindings -h`
 - If you're using custom bindings, you can cat your `config.fish` to see what key sequences you passed to `fzf_configure_bindings`
