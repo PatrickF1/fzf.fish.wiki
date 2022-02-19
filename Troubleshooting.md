@@ -26,11 +26,11 @@ See https://github.com/fish-shell/fish-shell/issues/7855.
 ### Unknown command: fzf_fish_custom_keybindings
 You may have missed the v7 migration announcement. Follow the [directions here](https://github.com/PatrickF1/fzf.fish/wiki/Migration-Guides#v7) to migrate.
 
-### Unknown option: --marker=*
-See https://github.com/PatrickF1/fzf.fish/discussions/149.
-
 ### Other text is being printed on top in fzf previews
 Whenever fzf previews a file, it executes the preview command in a new instance of Fish. And whenever Fish starts up, it sources your `config.fish` and the config files of installed plugins. So, check all your config files to see if they are printing something. See https://github.com/PatrickF1/fzf.fish/discussions/182.
 
 ### Custom fzf bindings to open file in another program not working
 See https://github.com/PatrickF1/fzf.fish/issues/203.
+
+### complete: Too many arguments
+See https://github.com/PatrickF1/fzf.fish/issues/226
