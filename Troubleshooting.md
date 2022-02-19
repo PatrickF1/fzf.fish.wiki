@@ -32,5 +32,5 @@ Whenever fzf previews a file, it executes the preview command in a new instance 
 ### Custom fzf bindings to open file in another program not working
 See https://github.com/PatrickF1/fzf.fish/issues/203.
 
-### complete: Too many arguments
-See https://github.com/PatrickF1/fzf.fish/issues/226
+### `fzf_configure_bindings` don't work, getting `complete: Too many arguments`
+You are probably running a fish version pre-3.2.0. Check your fish `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See https://github.com/PatrickF1/fzf.fish/issues/226
