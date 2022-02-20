@@ -10,7 +10,7 @@
 ### Search directory feature does not work
 
 - If you are on certain distribution of Linux, you will need to symlink `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
-- Similarly, on Debian-based distrubutions, you will need to symlink `batcat` to `bat` (see https://github.com/sharkdp/bat#installation).
+- Similarly, on Debian-based distributions, you will need to symlink `batcat` to `bat` (see https://github.com/sharkdp/bat#installation).
 - `fd`, by default, ignores files also ignored by git. Check your local and global `.gitignore` files to see if the files not showing up have been ignored.
 - Ensure [fdclone](https://hp.vector.co.jp/authors/VA012337/soft/fd/index.html) is not installed.
 
@@ -32,5 +32,5 @@ Whenever fzf previews a file, it executes the preview command in a new instance 
 ### Custom fzf bindings to open file in another program not working
 See https://github.com/PatrickF1/fzf.fish/issues/203.
 
-### `fzf_configure_bindings` don't work, getting `complete: Too many arguments`
-You are probably running a fish version pre-3.2.0. Check your fish `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See https://github.com/PatrickF1/fzf.fish/issues/226
+### Getting `complete: Too many arguments`, `fzf_configure_bindings` completions don't work
+fzf.fish requires [fish version >= 3.2.0](https://github.com/PatrickF1/fzf.fish#installation). You are probably running a version pre-3.2.0. Double check your version by checking `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See https://github.com/PatrickF1/fzf.fish/issues/226
