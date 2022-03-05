@@ -24,8 +24,8 @@ For variables and functions exposed to the user but not meant for the user to in
 
 ## Dependencies
 
-- [jorgebucaran/fishtape](https://github.com/IlanCosman/clownfish) - Runs Fish tests
-- [IlanCosman/clownfish](https://github.com/jorgebucaran/fishtape) - Mocks the behavior of commands
+- [jorgebucaran/fishtape](https://github.com/jorgebucaran/fishtape) - Runs Fish tests
+- [IlanCosman/clownfish](https://github.com/IlanCosman/clownfish) - Mocks the behavior of commands
 
 Run tests like so from the repository root
 
