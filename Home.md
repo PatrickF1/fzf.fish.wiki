@@ -8,7 +8,7 @@ Much of the content of the Wiki originally lived in the readme. Initially, it ma
 - There is a tension between providing comprehensive documentation and keeping the readme easy to scroll through. It requires a lot of effort to balance that.
 - No matter how succinct I tried to be, the readme was becoming very long, such that it was intimidating for prospective users and hard to navigate for existing users.
 - Most people reading the git log for the latest changes likely find non-feature-related diffs and commits changes distracting.
-- Making updates to the front page of the repo makes is more anxiety-ridden for me than releasing new features.
+- Making updates to the front page of the repo makes is more anxiety-ridden for me, but updating Wiki much less so.
 - Having multiple pages and a sidebar at my disposal makes organizing my thoughts a lot easier.
 - A lot of what I wanted to explain to users is not documentation per se (e.g. FAQ and design philosophy).
 - Finally, I obsess over my words and find myself writing and rewriting every sentence again and again.
