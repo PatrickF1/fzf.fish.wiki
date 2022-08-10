@@ -16,7 +16,7 @@ The result was a plugin that implements most of the same features but is faster,
 - a plugin that is more likely to attract contributors because it is more maintainable and has CI
 - a plugin that will be more frequently updated by its author (Jethro no longer uses fish)
 - to search git status, git log, shell variables and processes using fzf
-- to preview files while searching them
+- to preview whatever you are searching for
 - a tight integration with the command line to be able to pre-popualte the fzf query using the current token and replace it your selection
 - timestamps when searching command history
 
@@ -32,7 +32,7 @@ Fzf optionally comes with its own [Fish extension][]. It is substantial but `fzf
 - features for searching git status, git log, and shell variables
 - timestamps when searching command history
 - colorized results when searching for files
-- previews when searching for files
+- previews for whatever you are searching for
 - configurable key bindings
 - [autoloaded][autoloads] functions for faster shell startup
 - easier to read, maintain, and contribute to
