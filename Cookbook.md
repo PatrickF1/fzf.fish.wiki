@@ -54,3 +54,7 @@ The colors shown in the search directory feature are introduced by fd and then p
 
 ### How can I disable the fzf preview pane for a particular command?
 Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command) to pass `--preview=""` to the command. `--preview` will override the preview and result in no command being executed to generate the preview.
+
+### How can I toggle the preview window on and off while in fzf?
+From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--bind` option to assign a keybinding to call the `toggle-preview` action. e.g. `set fzf_dir_opts --bind ctrl-h:toggle-preview` will allow you to toggle the search file preview on and off using `Ctrl+H`. If you want to make the key binding available in all fzf windows, then add that option to `FZF_DEFAULT_OPTS` instead.
+
