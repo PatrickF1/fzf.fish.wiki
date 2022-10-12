@@ -19,8 +19,9 @@ Unfortunately, I have not built in an easy way to check the version of the plugi
 If you're using custom bindings, you can cat your config.fish and see the options you passed to fzf_configure_bindings to see what they are
 
 Alternatively, just run bind --user to view your bindings
+
 ### How can I customize only one key binding?
-This is now a first-class feature. See https://github.com/PatrickF1/fzf.fish#customize-key-bindings.
+This is now a [first-class feature](https://github.com/PatrickF1/fzf.fish#customize-key-bindings).
 
 ### How can I open fzf in a new Tmux-pane?
 Unlike [jethrokuan/fzf](https://github.com/jethrokuan/fzf), `fzf.fish` does not integrate with [fzf-tmux](https://github.com/junegunn/fzf#fzf-tmux-script). And this is because it requires minimal effort. Simply make the following function accessible, whether by defining it in your `config.fish` or in `~/.config/fish/functions/fzf.fish` (so that it will be autoloaded):
