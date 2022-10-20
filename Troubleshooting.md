@@ -1,7 +1,7 @@
 ### Default or custom key bindings do not work
 
 - Execute `bind` and check if there are bindings overriding the bindings starting with `_fzf_search_`.
-- Check that you are not invoking a feature from a different fzf plugin ([#257](https://github.com/PatrickF1/fzf.fish/discussions/257)).
+- Check that you are not invoking a command from a different fzf plugin ([#257](https://github.com/PatrickF1/fzf.fish/discussions/257)).
 - Check your terminal's key bindings to see if it's intercepting the key binding (see [#210](https://github.com/PatrickF1/fzf.fish/issues/210) and [#223](https://github.com/PatrickF1/fzf.fish/issues/223)).
 - Ensure [jethrokuan/fzf](https://github.com/jethrokuan/fzf) and the [Fish extension](https://github.com/junegunn/fzf/blob/master/shell/key-bindings.fish) that ships with fzf are uninstalled.
 - Ensure you're using the minimum required version of fish.
