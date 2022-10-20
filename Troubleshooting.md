@@ -8,7 +8,7 @@
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
 - Switch to a new terminal session ([#168](https://github.com/PatrickF1/fzf.fish/discussions/168)).
 
-### Search directory feature does not work
+### Search directory does not work
 
 - If you are on certain distribution of Linux, you will need to symlink `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
 - Similarly, on Debian-based distributions, you will need to symlink `batcat` to `bat` (see https://github.com/sharkdp/bat#installation).
