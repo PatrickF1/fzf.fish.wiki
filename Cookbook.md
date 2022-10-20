@@ -50,8 +50,8 @@ set fzf_history_opts --with-nth=4..
 ### How can I customize file previews based on the file type?
 While the `fzf_preview_file_cmd` only allows you to specify one command to execute to preview files, you can use that to specify a custom function defined by you that can handle different file types. Here is a [well-thought-out example](https://github.com/kidonng/dotfiles/blob/4356fb2be6db24e9433826a86f2aa1d5c5b671ed/.config/fish/functions/__fzf_preview_file_content.fish) submitted by @kidonng. And here is [another idea](https://github.com/kidonng/preview.fish) also from @kidonng.
 
-### How can I change the colors used in the search directory feature?
-The colors shown in the search directory feature are introduced by fd and then piped to fzf. Fd's colors can be configured by setting the `LS_COLORS` variable. See https://github.com/sharkdp/fd#colorized-output and [#170](https://github.com/PatrickF1/fzf.fish/discussions/170).
+### How can I change the colors used by Search Directory?
+The colors shown in Search Directory are set by fd and then piped to fzf. Fd's colors can be configured by setting the `LS_COLORS` variable. See https://github.com/sharkdp/fd#colorized-output and [#170](https://github.com/PatrickF1/fzf.fish/discussions/170).
 
 ### How can I disable the fzf preview pane for a particular command?
 Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command) to pass `--preview=""` to the command. `--preview` will override the preview and result in no command being executed to generate the preview.
