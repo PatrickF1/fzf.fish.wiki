@@ -8,7 +8,7 @@
 - In your terminal's settings, map Option to Meta (see [#54](https://github.com/PatrickF1/fzf.fish/issues/54)).
 - Switch to a new terminal session ([#168](https://github.com/PatrickF1/fzf.fish/discussions/168)).
 
-### Search directory does not work
+### Search Directory does not work
 
 - If you are on certain distribution of Linux, you will need to symlink `fdfind` to `fd` (see [#93](https://github.com/PatrickF1/fzf.fish/discussions/93)).
 - Similarly, on Debian-based distributions, you will need to symlink `batcat` to `bat` (see https://github.com/sharkdp/bat#installation).
@@ -21,7 +21,7 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
 
-### Search history command preview is missing colors
+### Search History Command preview is missing colors
 See https://github.com/fish-shell/fish-shell/issues/7855.
 
 ### Unknown command: fzf_fish_custom_keybindings
