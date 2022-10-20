@@ -2,11 +2,11 @@ If `fzf.fish` is a useful plugin, it is by standing on the shoulder of giants. T
 
 ### Jethrokuan/fzf
 
-[jethrokuan/fzf][] is another fzf plugin that provides similar features and is prevalent in the fish community (600+ stargazers and 30 contributors, including me). In fact, I referenced it frequently while developing this plugin—thank you Jethro!
+[jethrokuan/fzf][] is another fzf plugin that provides similar search commands and is prevalent in the fish community (600+ stargazers and 30 contributors, including me). In fact, I referenced it frequently while developing this plugin—thank you Jethro!
 
-So why _another_ fzf plugin? While contributing to `jethrokuan/fzf`, I was discouraged by the complexity and inefficiency of the code that resulted from feature cruft (e.g. it's feature set is redundant, providing overlapping ways to action on files: find, cd, and open, when the user could simply decide the action themselves via the command line) and poor design decisions (e.g. Tmux support was implemented using a variable command when it could have been more easily done with a function). Moreover, the plugin hadn't received a major update in over a year (Jethro later confirmed to me that he stopped using fish). Wanting a sharper, actively improving tool and to give back to the community, I decided to write my own.
+So why _another_ fzf plugin? While contributing to `jethrokuan/fzf`, I was discouraged by the complexity and inefficiency of the code that resulted from feature cruft (e.g. the search commands provide redundant, overlapping ways to action on files: find, cd, and open, when the user could simply decide the action themselves via the command line) and poor design decisions (e.g. Tmux support was implemented using a variable command when it could have been more easily done with a function). Moreover, the plugin hadn't received a major update in over a year (Jethro later confirmed to me that he stopped using fish). Wanting a sharper, actively improving tool and to give back to the community, I decided to write my own.
 
-The result was a plugin that implements most of the same features but is faster, easier to maintain, and more [Unix-y][unix philosophy]. Since porting over the main features, I've continued to iterate on the plugin, upgrading the existing features and adding completely new ones; see the list below for more details. Additionally, I invested generously into documentation and even set up continuous integration, making `fzf.fish` much easier to contribute to. However, I chose not to implement Tmux support directly, because users can easily add support externally themselves (see Cookbook); and tab completion, because even `jethrokuan/fzf`'s implementation of it is buggy as evidenced by the many [issues reported about it][].
+The result was a plugin that implements most of the same search commands but is faster, easier to maintain, and more [Unix-y][unix philosophy]. Since porting over the main search commands, I've continued to iterate on the plugin, upgrading the existing commands and adding completely new ones; see the list below for more details. Additionally, I invested generously into documentation and even set up continuous integration, making `fzf.fish` much easier to contribute to. However, I chose not to implement Tmux support directly, because users can easily add support externally themselves (see Cookbook); and tab completion, because even `jethrokuan/fzf`'s implementation of it is buggy as evidenced by the many [issues reported about it][].
 
 **TLDR:** choose `fzf.fish` over [jethrokuan/fzf][] if you want
 
@@ -16,6 +16,7 @@ The result was a plugin that implements most of the same features but is faster,
 - a plugin that is more likely to attract contributors because it is more maintainable and has CI
 - a plugin that will be more frequently updated by its author (Jethro no longer uses fish)
 - to search git status, git log, shell variables and processes using fzf
+- previews for everything you're searching for
 - to preview whatever you are searching for
 - a tight integration with the command line to be able to pre-popualte the fzf query using the current token and replace it your selection
 - timestamps when searching command history
@@ -29,7 +30,8 @@ and you don't mind
 
 Fzf optionally comes with its own [Fish extension][]. It is substantial but `fzf.fish` has these advantages over it:
 
-- features for searching git status, git log, and shell variables
+- commands for searching git status, git log, shell variables, and processes
+- previews on everything you're searching for
 - timestamps when searching command history
 - colorized results when searching for files
 - previews for whatever you are searching for
