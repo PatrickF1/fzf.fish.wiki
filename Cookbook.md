@@ -16,8 +16,12 @@ Unfortunately, I have not built in an easy way to check the version of the plugi
 - If you're using custom bindings, you can cat your `config.fish` to see what key sequences you passed to `fzf_configure_bindings`
 - Alternatively, you can just run `bind --user` and inspect them. They should be near the bottom.
 
-### How can I customize my key bindings?
-This is now a [first-class feature](https://github.com/PatrickF1/fzf.fish#customize-key-bindings).
+### How can I configure Search Directory to open up the current file in $EDITOR
+From [#273](https://github.com/PatrickF1/fzf.fish/pull/273).
+```
+# set -gx $EDITOR "nvim" # or "vim", or "code", etc.
+set fzf_dir_opts --bind "ctrl-o:execute($EDITOR {} &> /dev/tty)
+```
 
 ### How can I open fzf in a new Tmux-pane?
 Unlike [jethrokuan/fzf](https://github.com/jethrokuan/fzf), `fzf.fish` does not integrate with [fzf-tmux](https://github.com/junegunn/fzf#fzf-tmux-script). And this is because it requires minimal effort. Simply make the following function accessible, whether by defining it in your `config.fish` or in `~/.config/fish/functions/fzf.fish` (so that it will be autoloaded):
