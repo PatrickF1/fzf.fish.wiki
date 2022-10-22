@@ -11,16 +11,12 @@ I recommend taking a look at ensuing releases to make sure the release you picke
 ### How can I check which version of fzf.fish I'm on?
 Unfortunately, I have not built in an easy way to check the version of the plugin that you are running (there's not a simple, easy and clean way of doing it and fisher doesn't provide support for it either). The best way is to look at the git history of the repo and check which of the changes have been loaded into your fish shell by running `functions` on the function files. For example, the HEAD of v8.1 is [this commit](https://github.com/PatrickF1/fzf.fish/commit/22dd68487b2e53ee6f2bddef69cfd9c0c643bb95) and it contains a patch to `_fzf_search_processes`. You can run `functions _fzf_search_processes` to check if it contains that patch.
 
-### How can I quickly view my key bindings?
+### How can I view my key bindings?
 - If you're using the default bindings, you can quickly find them by running `fzf_configure_bindings -h`
 - If you're using custom bindings, you can cat your `config.fish` to see what key sequences you passed to `fzf_configure_bindings`
-- Alternatively, you can just run `bind --user` and inspect them
+- Alternatively, you can just run `bind --user` and inspect them. They should be near the bottom.
 
-If you're using custom bindings, you can cat your config.fish and see the options you passed to fzf_configure_bindings to see what they are
-
-Alternatively, just run bind --user to view your bindings
-
-### How can I customize only one key binding?
+### How can I customize my key bindings?
 This is now a [first-class feature](https://github.com/PatrickF1/fzf.fish#customize-key-bindings).
 
 ### How can I open fzf in a new Tmux-pane?
@@ -41,7 +37,7 @@ From [#169](https://github.com/PatrickF1/fzf.fish/discussions/169). While being 
 set --export fzf_history_opts "--nth=4.."
 ```
 
-### How can I hide the command timestamp from search history?
+### How can I hide the command timestamp from Search History?
 From [#193](https://github.com/PatrickF1/fzf.fish/discussions/193). You can use the `--with-nth` flag to transform the input passed into fzf and exclude the timestamp. Pass it into the search history flag using its custom fzf options flag:
 ```
 set fzf_history_opts --with-nth=4..
@@ -59,3 +55,5 @@ Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#pass-fzf-
 ### How can I toggle the preview window on and off while in fzf?
 From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--bind` option to assign a keybinding to call the `toggle-preview` action. e.g. `set fzf_dir_opts --bind ctrl-h:toggle-preview` will allow you to toggle the search file preview on and off using `Ctrl+H`. If you want to make the key binding available in all fzf windows, then add that option to `FZF_DEFAULT_OPTS` instead.
 
+### How can I make history respect chronological order?
+From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off sorting by best match and only filter with `set fzf_history_opts --no-sort`.
