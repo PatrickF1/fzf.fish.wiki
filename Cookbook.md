@@ -20,7 +20,7 @@ Unfortunately, I have not built in an easy way to check the version of the plugi
 From [#273](https://github.com/PatrickF1/fzf.fish/pull/273).
 ```
 # set -gx $EDITOR "nvim" # or "vim", or "code", etc.
-set fzf_dir_opts --bind "ctrl-o:execute($EDITOR {} &> /dev/tty)
+set fzf_directory_opts --bind "ctrl-o:execute($EDITOR {} &> /dev/tty)
 ```
 
 ### How can I open fzf in a new Tmux-pane?
