@@ -61,3 +61,6 @@ From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--b
 
 ### How can I make history respect chronological order?
 From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off sorting by best match and only filter with `set fzf_history_opts --no-sort`.
+
+### How can I bind a search command to Ctrl+Space
+From #[279](https://github.com/PatrickF1/fzf.fish/discussions/279). This functionality is currently not available in `fzf_configure_bindings` so you'll need to do the binding yourself.
