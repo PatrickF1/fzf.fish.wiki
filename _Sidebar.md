@@ -9,6 +9,6 @@
 - [[Troubleshooting]]
 - [[Cookbook]]
 - [[Migration Guides]]
-- [[Uninstall other fzf plugins]]
+- [[Uninstalling other fzf plugins]]
 
 [[Contributing]]
