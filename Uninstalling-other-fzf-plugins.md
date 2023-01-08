@@ -2,7 +2,7 @@
 
 ### [fzf's out of the box fish extension](https://github.com/junegunn/fzf/blob/master/shell/key-bindings.fish)
 You probably installed it when you ran its [installer](https://github.com/junegunn/fzf/blob/master/install). Uninstall by running the [uninstaller](https://github.com/junegunn/fzf/blob/master/uninstall). It may already exist on your system. For example, the homebrew uninstaller is here:
-```
+```sh
 cd (brew --prefix)
 /opt/fzf/uninstall
 ```
