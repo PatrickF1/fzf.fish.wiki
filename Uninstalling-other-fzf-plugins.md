@@ -2,7 +2,7 @@
 
 ### [fzf's out of the box fish extension](https://github.com/junegunn/fzf/blob/master/shell/key-bindings.fish)
 Check if you installed this:
-```
+```sh
 bind | grep fzf-history-widget
 ```
 If there is output, you probably installed it when you ran its [installer](https://github.com/junegunn/fzf/blob/master/install). Uninstall by running the [uninstaller](https://github.com/junegunn/fzf/blob/master/uninstall). It may already exist on your system. For example, the homebrew uninstaller is here:
