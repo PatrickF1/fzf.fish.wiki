@@ -32,7 +32,7 @@ Whenever fzf previews a file, it executes the preview command in a new instance 
 status is-interactive || exit
 ```
 
-See [#182](https://github.com/PatrickF1/fzf.fish/discussions/182 and [#289](https://github.com/PatrickF1/fzf.fish/issues/289).
+See [#182](https://github.com/PatrickF1/fzf.fish/discussions/182) and [#289](https://github.com/PatrickF1/fzf.fish/issues/289).
 
 ### Custom fzf bindings to open file in another program not working
 See https://github.com/PatrickF1/fzf.fish/issues/203.
