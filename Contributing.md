@@ -33,7 +33,7 @@ Run tests like so from the repository root
 CI=true fishtape tests/**.fish
 ```
 
-`CI=true` prevents `config.fish` from being skipped.
+`CI=true` prevents `config/fzf.fish` and `fzf_configure_bindings` from being skipped.
 
 # Feature development
 
