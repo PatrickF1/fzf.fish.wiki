@@ -11,7 +11,11 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
   - Note that MacOS utils often do not support long flags, in which case one should use the short option for cross-platform compatibility
 - Piping > command substitution
 - variable names should be snake cased
-- functions and global variables that the user should not interact with should be prepended with `_`
+
+## Variables
+
+- global variables that the user should not interact with should be prepended with `_`
+- keep variables functionally scoped
 
 ## Format
 Fish code formatting is done via `fish_indent`, which is available as a VSCode plugin.
