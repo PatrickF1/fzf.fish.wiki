@@ -6,7 +6,6 @@ Copied and adapted from [Tide's Contributing guide](https://github.com/IlanCosma
 
 - `if` > `and` or `or`
 - `test` > `[...]`
-- `printf` > `echo`
 - Long forms of flags > short forms
   - Use short form for frequently used commands such as `set`
   - Note that MacOS utils often do not support long flags, in which case one should use the short option for cross-platform compatibility
