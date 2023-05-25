@@ -15,3 +15,6 @@ If you can't find the uninstaller on your system, download the source and execut
 
 ### [jethrokuan/fzf](https://github.com/jethrokuan/fzf)
 Uninstall with `fisher remove jethokuan/fzf` if you installed using fisher.
+
+### [usami-k/search-history](https://github.com/usami-k/search-history)
+Uninstall with `fisher remove usami-k/search-history` if you installed using fisher.
