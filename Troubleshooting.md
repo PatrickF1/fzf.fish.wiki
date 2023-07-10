@@ -19,13 +19,13 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
 
-### Search History Command preview is missing colors
+### Search History command preview is missing colors
 See https://github.com/fish-shell/fish-shell/issues/7855.
 
 ### Unknown command: fzf_fish_custom_keybindings
 You may have missed the v7 migration announcement. Follow the [directions here](https://github.com/PatrickF1/fzf.fish/wiki/Migration-Guides#v7) to migrate.
 
-### Error text being printed on top/bottom of fzf previews
+### Text being printed on top/bottom of fzf previews
 Whenever fzf previews a file, it executes the preview command in a new instance of Fish. And whenever Fish starts up, it sources your `config.fish` and the config files of installed plugins. So, check all your config files to see if they are printing something or erroring. Put configuration meant only for interactive use under
 ```sh
 status is-interactive || exit
