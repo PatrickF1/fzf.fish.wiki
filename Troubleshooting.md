@@ -34,7 +34,7 @@ status is-interactive || exit
 See [#182](https://github.com/PatrickF1/fzf.fish/discussions/182) and [#289](https://github.com/PatrickF1/fzf.fish/issues/289).
 
 ### Custom fzf bindings to open file in another program not working
-See https://github.com/PatrickF1/fzf.fish/issues/203.
+See [#203](https://github.com/PatrickF1/fzf.fish/issues/203).
 
 ### Getting `complete: Too many arguments`, `fzf_configure_bindings` completions don't work
-fzf.fish requires [fish version >= 3.2.0](https://github.com/PatrickF1/fzf.fish#installation). You are probably running a version pre-3.2.0. Double check your version by checking `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See https://github.com/PatrickF1/fzf.fish/issues/226
+fzf.fish requires [fish version >= 3.2.0](https://github.com/PatrickF1/fzf.fish#installation). You are probably running a version pre-3.2.0. Double check your version by checking `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See [#226](https://github.com/PatrickF1/fzf.fish/issues/226).
