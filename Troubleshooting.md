@@ -19,6 +19,9 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
 
+### `fzf_preview_file_cmd` and `fzf_preview_dir_cmd` not being used
+See https://github.com/PatrickF1/fzf.fish/issues/305.
+
 ### Search History command preview is missing colors
 See https://github.com/fish-shell/fish-shell/issues/7855.
 
