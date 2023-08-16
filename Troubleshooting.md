@@ -15,7 +15,7 @@
 
 ### Unable to set custom FZF_DEFAULT_OPTS
 Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/106). If you're getting this error `set: Universal variable 'FZF_DEFAULT_OPTS' is shadowed by the global variable of the same name.`, try these steps:
-- close your current fish session, open a new shell, and checking if `FZF_DEFAULT_OPTS` is now the right value
+- close your current fish session, open a new shell, and check if `FZF_DEFAULT_OPTS` is now the right value
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
 
@@ -40,4 +40,4 @@ See [#182](https://github.com/PatrickF1/fzf.fish/discussions/182) and [#289](htt
 See [#203](https://github.com/PatrickF1/fzf.fish/issues/203).
 
 ### Getting `complete: Too many arguments`, `fzf_configure_bindings` completions don't work
-fzf.fish requires [fish version >= 3.2.0](https://github.com/PatrickF1/fzf.fish#installation). You are probably running a version pre-3.2.0. Double check your version by checking `$version` instead of `fish --version`. The reason is that it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, out-dated fish binary. This is especially the case on Ubuntu. See [#226](https://github.com/PatrickF1/fzf.fish/issues/226).
+You are probably running a version pre-3.2.0. Double check your version by checking `$version` instead of `fish --version`because it's possible for the fish on your PATH to be updated but your terminal be configured to open up a different, older fish. This is especially the case on Ubuntu. See [#226](https://github.com/PatrickF1/fzf.fish/issues/226).
