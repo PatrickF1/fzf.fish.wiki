@@ -47,6 +47,9 @@ Before opening up a PR to add a new feature, please run the idea by me and the c
 
 When developing new features or changing existing features, make sure to update the readme and add tests.
 
+# Linting
+The CI does a lint check using [Prettier](https://prettier.io) with out-of-the-box settings. Therefore, if you are modifying any Markdown or Yaml files, be sure to install a Prettier extension or run Prettier on your modified files or your commits may not pass CI.
+
 # General OSS development resources
 These are resources I read that I'd like to aspire to and hope can be helpful for others as well. They are not necessarily relevant to fzf.fish.
 - https://mitchellh.com/writing/contributing-to-complex-projects
