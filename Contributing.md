@@ -1,5 +1,10 @@
 # Linting
-The CI does a lint check using [Prettier](https://prettier.io) with out-of-the-box settings. Therefore, if you are modifying any Markdown or Yaml files, be sure to install a Prettier extension or run Prettier on your modified files or your commits may not pass CI.
+The CI does a lint check on Markdown and YAML using [Prettier](https://prettier.io) with out-of-the-box settings and `fish_indent` on fish code. Therefore,
+- if you are modifying any Markdown or Yaml files, run Prettier on the modified files
+- if you are modifying fish code, run fish_indent on the modified .fish files
+- you may want to just install a Prettier and Fish extension in your editor of choice to handle these tasks for you
+
+...or your commits may not pass CI.
 
 # Code Conventions
 
@@ -47,7 +52,6 @@ CI=true fishtape tests/**.fish
 Before opening up a PR to add a new feature, please run the idea by me and the community through a [Discussion](https://github.com/PatrickF1/fzf.fish/discussions/categories/ideas). That way, we can make sure the feature has the right characteristics and you don't risk investing time into a feature that ultimately doesn't fit.
 
 When developing new features or changing existing features, make sure to update the readme and add tests.
-
 
 # General OSS development resources
 These are resources I read that I'd like to aspire to and hope can be helpful for others as well. They are not necessarily relevant to fzf.fish.
