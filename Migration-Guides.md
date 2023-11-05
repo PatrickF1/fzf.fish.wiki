@@ -2,7 +2,7 @@
 Don't like the new changes? Don't have enough time to migrate? Freeze your plugin at its current version and update when you're ready. See the [Cookbook](https://github.com/PatrickF1/fzf.fish/wiki/Cookbook#how-can-i-use-a-specific-release-of-fzffish).
 
 # [v10.1](https://github.com/PatrickF1/fzf.fish/releases/tag/v10.1)
-Search Directory's and Search Variable's [custom fzf opts variables (used to pass fzf options to specific commands)](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-for-a-specific-command) were renamed in `v9.5`. Now the old, deprecated names have been completely removed.
+Search Directory's and Search Variable's [custom fzf opts variables (used to configure fzf options for specific commands)](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-for-a-specific-command) were renamed in `v9.5`. Now the old, deprecated names have been completely removed.
 
 - Search Directory: if you use `fzf_dir_opts`, switch to `fzf_directory_opts`
 - Search Variables: if you use `fzf_shell_vars_opts`, switch to `fzf_variables_opts`
