@@ -22,8 +22,9 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 ### `fzf_preview_file_cmd` and `fzf_preview_dir_cmd` not being used
 See https://github.com/PatrickF1/fzf.fish/issues/305.
 
-### Search History command preview is missing colors
-See https://github.com/fish-shell/fish-shell/issues/7855.
+### Search History doesn't work
+- If it's outputting newlines when run, make sure you are on fzf 0.33 or later. Many Linux distros including Ubuntu don't have it yet. ([#312](https://github.com/PatrickF1/fzf.fish/issues/312))
+- If the command preview is missing colors, see https://github.com/fish-shell/fish-shell/issues/7855.
 
 ### Unknown command: fzf_fish_custom_keybindings
 You may have missed the v7 migration announcement. Follow the [directions here](https://github.com/PatrickF1/fzf.fish/wiki/Migration-Guides#v7) to migrate.
