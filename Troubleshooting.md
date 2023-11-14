@@ -1,4 +1,4 @@
-### My configuration variables e.g. `fzf_preview_file_cmd` are not being used
+### My configuration variables (e.g. fzf_preview_file_cmd) are not being used
 No, you don't have to export the variables. A common problem is that your config has `if not status is-interactive` preventing them from being executed. See [#305](https://github.com/PatrickF1/fzf.fish/issues/305) and [#316](https://github.com/PatrickF1/fzf.fish/issues/316).
 
 ### Default or custom key bindings do not work
