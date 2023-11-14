@@ -1,3 +1,6 @@
+### My configuration variables e.g. `fzf_preview_file_cmd` are not being used
+No, you don't have to export the variables. A common problem is that your config has `if not status is-interactive` preventing them from being executed. See [#305](https://github.com/PatrickF1/fzf.fish/issues/305) and [#316](https://github.com/PatrickF1/fzf.fish/issues/316).
+
 ### Default or custom key bindings do not work
 
 - Execute `bind` and check if there are bindings overriding the bindings starting with `_fzf_search_`.
@@ -18,9 +21,6 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - close your current fish session, open a new shell, and check if `FZF_DEFAULT_OPTS` is now the right value
 - use `set --show FZF_DEFAULT_OPTS` to determine what's overshadowing it
 - uninstall and reinstall the plugin
-
-### `fzf_preview_file_cmd` and `fzf_preview_dir_cmd` not being used
-See https://github.com/PatrickF1/fzf.fish/issues/305.
 
 ### Search History doesn't work
 - If it's outputting newlines when run, make sure you are on fzf 0.33 or later. Many Linux distros including Ubuntu don't have it yet. ([#312](https://github.com/PatrickF1/fzf.fish/issues/312))
