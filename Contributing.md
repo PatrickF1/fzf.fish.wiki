@@ -49,11 +49,4 @@ CI=true fishtape tests/**.fish
 
 # Feature development
 
-Before opening up a PR to add a new feature, please run the idea by me and the community through a [Discussion](https://github.com/PatrickF1/fzf.fish/discussions/categories/ideas). That way, we can make sure the feature has the right characteristics and you don't risk investing time into a feature that ultimately doesn't fit.
-
-When developing new features or changing existing features, make sure to update the readme and add tests.
-
-# General OSS development resources
-These are resources I read that I'd like to aspire to and hope can be helpful for others as well. They are not necessarily relevant to fzf.fish.
-- https://mitchellh.com/writing/contributing-to-complex-projects
-- https://mitchellh.com/writing/building-large-technical-projects
+Before opening up a PR to add a new feature, first decide if it'll be a good fit. The best way is to read the [Design Philosophy page](https://github.com/PatrickF1/fzf.fish/wiki/Design-Philosophy), which includes the criteria for new features. If you did and you still think it's a good fit, then go for it. Just be sure to update the readme and add tests.
