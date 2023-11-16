@@ -4,9 +4,9 @@ Welcome to the Wiki, where you can read the Q&A style help or learn about the vi
 Bear in mind that while I update the Wiki in lockstep with the `main` branch, I do not keep around documentation pertaining only to previous versions. Therefore, consider updating `fzf.fish` before reading the Wiki.
 
 ## Why are new issues, pull requests, and discussions disabled?
-First off, **fzf.fish is not abandoned**. The truth is I'm burnt out with fzf.fish. I love adding new features, but responding to the messages I get has been distracting, frustrating and time consuming. Sometimes it's helping users debug issues that often turn out to be user error has been. Sometimes it's heart-wrenchingly declining a PR someone put _a lot_ of work into but is a bad fit. Sometimes, it's saying no to new ideas that several people want but are costly to implement and I just don't have the time anymore. Rarely, thankfully--but it has happened--it's defending my product or design decisions from condescending accusers.
+First off, **fzf.fish is not abandoned**. The truth is I need to protect my focus. I love adding new features, but responding to the messages I get has been distracting, frustrating and time consuming. Sometimes it's helping users debug issues that often turn out to be user error has been. Sometimes it's heart-wrenchingly declining a PR someone put _a lot_ of work into but is unfortunately a bad fit. Frequently its saying no to requests for new features that I simply have no interest or energy for, or would be a bad fit. Rarely, thankfully--but it has happened--it's emotionally defending my product or design decisions from detractors.
 
-It has reached a point where I am demotivated to add new features because I dread the long flood of messages that come after. Of course, sometimes I get bug reports and ideas, but many are out.
+I have become demotivated to add new features because I dread the long flood of messages that come after. Of course, sometimes I get helpful and encouraging messages, but the balance is heavily shifted in the unhelpful direciton.
 
 I considered disabling notifications and not checking fzf.fish but it's hard not to. Plus, it's rude to the those who ask questions and wait indefinitely for a reply. So instead, this is my new plan to balance feedback with my own energy levels:
 - By default, interactions are disabled with the repository. 
@@ -14,7 +14,7 @@ I considered disabling notifications and not checking fzf.fish but it's hard not
 - Once I believe fzf.fish is stable, I will disable it.
 - I will occasionally pull for feedback from trusted collaborators.
 
-I believe that in the long run, this is better for everyone because I will have more energy to work on fzf.fish.
+I expect this change will make working on fzf.fish more enjoyable for me and give me more space to thoughtfully guide its evolution. And hopefully in the long run, this will better for everyone.
 
 ## Why did I move documentation from the readme to the Wiki?
 Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as the readme is easily accessible and can be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
