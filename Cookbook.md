@@ -64,3 +64,6 @@ From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off 
 
 ### How can I bind a search command to Ctrl+Space?
 This is currently not supported by `fzf_configure_bindings` but can be done manually using `bind -k`. See [#279](https://github.com/PatrickF1/fzf.fish/discussions/279) for more details.
+
+### How can I create one shortcut for searching files, one for searching directories?
+See [#303](https://github.com/PatrickF1/fzf.fish/discussions/303).
