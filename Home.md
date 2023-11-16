@@ -13,7 +13,7 @@ So instead, this is my new plan to balance feedback with my own energy levels:
 - When I add new features, I will re-enable interactions for a time to gather feedback and bug reports for a few weeks. In this short period, I can be fully available and reply to issues.
 - Once I believe fzf.fish is stable, I will disable it.
 - I will occasionally pull for feedback from trusted collaborators.
-- **Users who need help with existing features can unblock themselves by searching the existing issues and discussions.**
+- **Users who need help with existing features can unblock themselves by searching the Wiki and existing issues and discussions.**
 
 I expect this change will make working on fzf.fish more enjoyable for me and give me more space to thoughtfully guide its evolution. And hopefully in the long run, this will better for everyone.
 
