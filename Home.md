@@ -16,7 +16,7 @@ So instead, this is my new plan to balance feedback with my own energy levels:
 
 I expect this change will make working on fzf.fish more enjoyable for me and give me more space to thoughtfully guide its evolution. And hopefully in the long run, this will better for everyone.
 
-## Why did I move documentation from the readme to the Wiki?
+## Why does documentation live on the Wiki instead of the readme?
 Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as the readme is easily accessible and can be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
 - There is a tension between providing comprehensive documentation and keeping the readme easy to scroll through. It requires a lot of effort to balance that.
 - No matter how succinct I tried to be, the readme was becoming very long, such that it was intimidating for prospective users and hard to navigate for existing users.
