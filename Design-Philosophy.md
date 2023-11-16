@@ -1,7 +1,6 @@
-## Project charter
 fzf.fish exists to help users find what they often need in a faster, more intuitive way than before by leveraging fzf.
 
-## Feature design philosophy
+# Feature design philosophy
 At the feature level, the design philosophy can be summed up as this ([quoting @JorgeBucaran](https://github.com/jorgebucaran/fisher/issues/610)):
 > Small is beautiful, make each program do one thing well, and use composition.
 
