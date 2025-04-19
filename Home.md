@@ -15,7 +15,7 @@ So instead, this is my new plan to balance feedback with my own energy levels:
 - I will occasionally pull for feedback from trusted collaborators.
 - **Users who need help with existing features can unblock themselves by searching the Wiki and existing issues and discussions.**
 
-I expect this change to make working on fzf.fish more enjoyable for me and give me more space to thoughtfully guide its evolution. And hopefully in the long run, this will better for everyone.
+I expect this change to make working on fzf.fish more enjoyable for me and give me more space to thoughtfully guide its evolution. And hopefully in the long run, this will be better for everyone.
 
 ## Why does documentation live on the Wiki instead of the readme?
 Much of the content of the Wiki originally lived in the readme. Initially, it made sense to consolidate all the documentation on the readme as the readme is easily accessible and can be updated alongside the code. However, this became burdensome and counterproductive as the plugin grew:
