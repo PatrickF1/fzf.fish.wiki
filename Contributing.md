@@ -33,6 +33,14 @@ All variables and functions should be named in `snake_case`.
 For variables and functions exposed to the user but not meant for the user to interact with, prepend an underscore in front of the name.
 
 # Testing
+## Local testing with fisher
+To install and run a local branch when using [fisher](https://github.com/jorgebucaran/fisher) as your plugin manager
+```
+cd <local repo path>
+git checkout <your local feature branch>
+fisher remove patrickf1/fzf.fish
+fisher install .
+```
 
 ## Dependencies
 
