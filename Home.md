@@ -25,4 +25,4 @@ Much of the content of the Wiki originally lived in the readme. Initially, it ma
 - Making updates to the front page of the repo is anxiety-ridden for me, but updating Wiki much less so.
 - Having multiple pages and a sidebar at my disposal makes organizing the content easier.
 - Much of what I wanted to explain to users is not documentation per se (e.g. FAQ and design philosophy).
-- Finally, I obsess over my words and find myself writing and rewriting every sentence again and again.
+- Finally, I obsess over my words and find myself writing and rewriting every sentence.
