@@ -60,7 +60,7 @@ Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#change-fz
 From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--bind` option to assign a keybinding to call the `toggle-preview` action. e.g. `set fzf_directory_opts --bind ctrl-h:toggle-preview` will allow you to toggle the search file preview on and off using `Ctrl+H`. If you want to make the key binding available in all fzf windows, then add that option to `FZF_DEFAULT_OPTS` instead.
 
 ### How can I make history respect chronological order?
-From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off sorting by best match and only filter with `set fzf_history_opts --no-sort`.
+From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off sorting by best match and only filter with `set fzf_history_opts --no-sort`. If you want to see a command among the ones executed before and after it, hit <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> during the search to toggle [raw mode](https://junegunn.github.io/fzf/releases/0.66.0/#1-introducing-raw-mode), which also shows the commands that don't match, dimmed.
 
 ### How can I bind a search command to Ctrl+Space?
 Pass `ctrl-space` to `fzf_configure_bindings`. For example, `fzf_configure_bindings --directory=ctrl-space` binds Search Directory to it.

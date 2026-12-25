@@ -1,8 +1,8 @@
 # What if I'm not ready to migrate?
 Don't like the new changes? Don't have enough time to migrate? Freeze your plugin at its current version and update when you're ready. See the [Cookbook](https://github.com/PatrickF1/fzf.fish/wiki/Cookbook#how-can-i-use-a-specific-release-of-fzffish).
 
-# Next release
-[fzf](https://github.com/junegunn/fzf) minimum version now 0.46.0, up from 0.33.0. If you are using anything older, you will need to upgrade or Search Directory may not open, and its key for listing hidden and ignored files will not work.
+# [v12](https://github.com/PatrickF1/fzf.fish/releases/tag/v12.0)
+[fzf](https://github.com/junegunn/fzf) minimum version now 0.66.0, up from 0.33.0. If you are using anything older, you will need to upgrade or Search Git Log and Search History will not open, and Search Directory may not either. Your Linux distro may package an older one (e.g. Debian 13 ships 0.60.3). If you can't upgrade, freeze fzf.fish at v11.2.
 
 # [v11](https://github.com/PatrickF1/fzf.fish/releases/tag/v11.0)
 [fish](https://fishshell.com) minimum version now 4.0.0. If you are using fish 3, you will need to upgrade or the default key bindings will not work.

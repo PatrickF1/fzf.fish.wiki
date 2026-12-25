@@ -24,7 +24,7 @@ Originally reported in [#106](https://github.com/PatrickF1/fzf.fish/discussions/
 - uninstall and reinstall the plugin
 
 ### Search History doesn't work
-- If it's outputting newlines when run, make sure your version of fzf meets the [minimum required version](https://github.com/PatrickF1/fzf.fish#installation). Your Linux distro may package an older one. ([#312](https://github.com/PatrickF1/fzf.fish/issues/312))
+- If it (or Search Git Log) doesn't open or outputs newlines when run, make sure your version of fzf meets the [minimum required version](https://github.com/PatrickF1/fzf.fish#installation). Your Linux distro may package an older one. ([#312](https://github.com/PatrickF1/fzf.fish/issues/312))
 - If the command preview is missing colors, see https://github.com/fish-shell/fish-shell/issues/7855.
 
 ### Unknown command: fzf_fish_custom_keybindings
