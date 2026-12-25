@@ -44,16 +44,18 @@ fisher install .
 
 ## Dependencies
 
-- [jorgebucaran/fishtape](https://github.com/jorgebucaran/fishtape) - Runs Fish tests
-- [IlanCosman/clownfish](https://github.com/IlanCosman/clownfish) - Mocks the behavior of commands
+- [jorgebucaran/fishtape](https://github.com/jorgebucaran/fishtape) 4 or later - Runs Fish tests
+- fzf, fd, and bat - Executed by some of the tests; see the [minimum required versions](https://github.com/PatrickF1/fzf.fish#installation)
+
+To mock the behavior of a command in a test, source `tests/_resources/mock.fish` and use `mock`.
 
 Run tests like so from the repository root
 
 ```console
-CI=true fishtape tests/**.fish
+CI=true fishtape tests/*.fish
 ```
 
-`CI=true` prevents `config/fzf.fish` and `fzf_configure_bindings` from being skipped.
+`CI=true` prevents `conf.d/fzf.fish` and `fzf_configure_bindings` from being skipped.
 
 # Feature development
 

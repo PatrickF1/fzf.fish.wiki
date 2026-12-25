@@ -1,8 +1,14 @@
 # What if I'm not ready to migrate?
 Don't like the new changes? Don't have enough time to migrate? Freeze your plugin at its current version and update when you're ready. See the [Cookbook](https://github.com/PatrickF1/fzf.fish/wiki/Cookbook#how-can-i-use-a-specific-release-of-fzffish).
 
+# Next release
+[fzf](https://github.com/junegunn/fzf) minimum version now 0.46.0, up from 0.33.0. If you are using anything older, you will need to upgrade or Search Directory may not open, and its key for listing hidden and ignored files will not work.
+
+# [v11](https://github.com/PatrickF1/fzf.fish/releases/tag/v11.0)
+[fish](https://fishshell.com) minimum version now 4.0.0. If you are using fish 3, you will need to upgrade or the default key bindings will not work.
+
 # [v10.1](https://github.com/PatrickF1/fzf.fish/releases/tag/v10.1)
-Search Directory's and Search Variable's [custom fzf opts variables (used to configure fzf options for specific commands)](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-for-a-specific-command) were renamed in `v9.5`. Now the old, deprecated names have been completely removed.
+Search Directory's and Search Variable's [custom fzf opts variables (used to configure fzf options for specific commands)](https://github.com/PatrickF1/fzf.fish#change-fzf-options-for-a-specific-command) were renamed in `v9.5`. Now the old, deprecated names have been completely removed.
 
 - Search Directory: if you use `fzf_dir_opts`, switch to `fzf_directory_opts`
 - Search Variables: if you use `fzf_shell_vars_opts`, switch to `fzf_variables_opts`

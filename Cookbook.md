@@ -19,8 +19,8 @@ Unfortunately, I have not built in an easy way to check the version of the plugi
 ### How can I configure Search Directory to open up the current file in $EDITOR
 From [#273](https://github.com/PatrickF1/fzf.fish/pull/273).
 ```
-# set -gx $EDITOR "nvim" # or "vim", or "code", etc.
-set fzf_directory_opts --bind "ctrl-o:execute($EDITOR {} &> /dev/tty)
+# set -gx EDITOR "nvim" # or "vim", or "code", etc.
+set fzf_directory_opts --bind "ctrl-o:execute($EDITOR {} &> /dev/tty)"
 ```
 
 ### How can I open fzf in a new Tmux-pane?
@@ -54,7 +54,7 @@ While the `fzf_preview_file_cmd` only allows you to specify one command to execu
 The colors shown in Search Directory are set by fd and then piped to fzf. Fd's colors can be configured by setting the `LS_COLORS` variable. See https://github.com/sharkdp/fd#colorized-output and [#170](https://github.com/PatrickF1/fzf.fish/discussions/170).
 
 ### How can I disable the fzf preview pane for a particular command?
-Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#pass-fzf-options-to-a-specific-command) to pass `--preview=""` to the command. `--preview` will override the preview and result in no command being executed to generate the preview.
+Use [custom fzf options feature](https://github.com/PatrickF1/fzf.fish#change-fzf-options-for-a-specific-command) to pass `--preview=""` to the command. `--preview` will override the preview and result in no command being executed to generate the preview.
 
 ### How can I toggle the preview window on and off while in fzf?
 From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--bind` option to assign a keybinding to call the `toggle-preview` action. e.g. `set fzf_directory_opts --bind ctrl-h:toggle-preview` will allow you to toggle the search file preview on and off using `Ctrl+H`. If you want to make the key binding available in all fzf windows, then add that option to `FZF_DEFAULT_OPTS` instead.
@@ -63,7 +63,7 @@ From [#266](https://github.com/PatrickF1/fzf.fish/discussions/266). Use the `--b
 From [#272](https://github.com/PatrickF1/fzf.fish/issues/272). You can turn off sorting by best match and only filter with `set fzf_history_opts --no-sort`.
 
 ### How can I bind a search command to Ctrl+Space?
-This is currently not supported by `fzf_configure_bindings` but can be done manually using `bind -k`. See [#279](https://github.com/PatrickF1/fzf.fish/discussions/279) for more details.
+Pass `ctrl-space` to `fzf_configure_bindings`. For example, `fzf_configure_bindings --directory=ctrl-space` binds Search Directory to it.
 
 ### How can I create one shortcut for searching files, one for searching directories?
 See [#303](https://github.com/PatrickF1/fzf.fish/discussions/303).
